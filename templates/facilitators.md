@@ -5,6 +5,8 @@ description: "Production facilitator services for x402 payments."
 
 These listings are maintained in [community-tools](https://github.com/x402-foundation/community-tools). To request a listing or report an outdated one, open an issue there.
 
+> These facilitators are run by third parties. The x402 Foundation does not review or endorse them. Check a service yourself before you send payments through it.
+
 [Facilitators](/core-concepts/facilitator) verify and settle x402 payments on behalf of resource servers. 
 Anyone can run a facilitator. You can [run your own](/core-concepts/network-and-token-support#running-your-own-facilitator) or [self-facilitate](https://github.com/x402-foundation/x402/tree/main/examples/typescript/servers/self-facilitation). 
 The table below lists selected production options; it is not an exhaustive catalog. 

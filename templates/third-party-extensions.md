@@ -5,6 +5,8 @@ description: "Community packages that read or write x402 protocol extensions or 
 
 These listings are maintained in [community-tools](https://github.com/x402-foundation/community-tools). To request a listing or report an outdated one, open an issue there.
 
+> These tools are built and maintained by third parties. The x402 Foundation does not review their code or endorse them. Check a tool yourself before you use it, especially with private keys.
+
 Extensions are a canonical x402 concept introduced in [x402 v2](https://github.com/x402-foundation/x402/blob/main/specs/x402-specification-v2.md). Resource servers advertise supported extensions on `PaymentRequired`, clients echo them on `PaymentPayload`, and normative extension definitions live under [specs/extensions](https://github.com/x402-foundation/x402/tree/main/specs/extensions).
 
 The tables below split community packages by whether they touch the `extensions` field on x402 wire payloads.

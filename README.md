@@ -27,6 +27,18 @@ A maintainer declines a request by closing its issue. A request closed by a main
 
 Members of `@x402-foundation/dev-tools` and `@x402-foundation/core` approve the pull requests that add or change listings. Nobody approves a listing they requested or for a tool they work on; another member reviews it. A member who does may lose the permission to approve listings.
 
+The workflow cannot judge everything. Before approving, take a short look at the pages the listing links to:
+
+- It works with x402 and does not only mention it.
+- A tool does its job without a closed service of its vendor.
+- Nothing is obviously deceptive, such as asking for a private key or claiming to belong to a project it does not belong to.
+- The requester's relation to the project is plausible.
+- The name, the description and the table are right.
+
+This is not a code review. If you notice a security problem anyway, tell the owner in private, not in the request.
+
+To decline a request, say which criterion it does not meet, close its issue, and close its pull request too.
+
 ## Updating or removing a listing
 
 A listing is one file in `tools/`. To change it, open a pull request that edits that file; to remove it, one that deletes it. The same checks run on the pull request and show what still needs to change.
