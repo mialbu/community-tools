@@ -1,6 +1,6 @@
 # Listing criteria
 
-These criteria decide whether a third-party tool or facilitator is listed in the x402 developer tools. They are checked by a workflow when a listing is requested and again every week.
+These criteria decide whether a third-party tool or facilitator is listed in the x402 developer tools. A workflow checks them when a listing is requested and again every week. What it cannot judge is checked by the person who approves the listing.
 
 A listing is not an endorsement or a security review of the tool.
 
@@ -11,6 +11,8 @@ Every tool passes the same criteria. There is no ranking between listed tools.
 - The same package or service has one row across all tables. Separate products of one vendor, such as an SDK and a facilitator, are separate tools.
 - Every link in the row resolves.
 - The description says what the tool does in one sentence, without prices or marketing claims.
+- The linked pages do not promote a token of the project, for example its price or where to buy it. Accepting or using a token is fine.
+- The linked pages are not deceptive: they do not ask for a private key or seed phrase, and do not claim to belong to a project they do not belong to.
 
 ## SDKs, extensions and utilities
 

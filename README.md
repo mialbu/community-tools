@@ -31,6 +31,7 @@ The workflow cannot judge everything. Before approving, take a short look at the
 
 - It works with x402 and does not only mention it.
 - A tool does its job without a closed service of its vendor.
+- The linked pages do not promote a token of the project.
 - Nothing is obviously deceptive, such as asking for a private key or claiming to belong to a project it does not belong to.
 - The requester's relation to the project is plausible.
 - The name, the description and the table are right.
