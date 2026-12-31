@@ -2,7 +2,7 @@
   "id": "raxol-payments",
   "name": "raxol_payments",
   "table": "sdks",
-  "url": "https://github.com/DROOdotFOO/raxol/tree/master/packages/raxol_payments",
+  "url": "https://github.com/DROOdotFOO/raxol-agent/tree/main/packages/raxol_payments",
   "description": "x402 client for Elixir/OTP agents, with ledger-enforced spend limits",
   "languages": [
     "Elixir"
@@ -10,14 +10,14 @@
   "links": [
     {
       "label": "GitHub",
-      "url": "https://github.com/DROOdotFOO/raxol/tree/master/packages/raxol_payments"
+      "url": "https://github.com/DROOdotFOO/raxol-agent/tree/main/packages/raxol_payments"
     },
     {
       "label": "Hex",
       "url": "https://hex.pm/packages/raxol_payments"
     }
   ],
-  "repository": "https://github.com/DROOdotFOO/raxol",
+  "repository": "https://github.com/DROOdotFOO/raxol-agent",
   "request": "https://github.com/x402-foundation/x402/pull/3107",
   "requested_by": "DROOdotFOO",
   "migrated": true
